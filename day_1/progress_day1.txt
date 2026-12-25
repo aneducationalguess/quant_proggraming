@@ -1,0 +1,1 @@
+learned the basics of numpy including how to create and modify arrays and initialization of arrays
